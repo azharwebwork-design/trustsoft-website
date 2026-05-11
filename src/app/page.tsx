@@ -92,10 +92,6 @@ export default async function Home() {
                 ))}
               </div>
             </div>
-            <div className="absolute -bottom-5 left-4 hidden rounded-2xl border border-orange-100 bg-white px-5 py-4 shadow-lg sm:block">
-              <p className="text-sm font-bold text-slate-500">هوية تقنية واضحة</p>
-              <p className="text-lg font-black text-[#f47b20]">أزرق + برتقالي</p>
-            </div>
           </div>
         </div>
       </section>
