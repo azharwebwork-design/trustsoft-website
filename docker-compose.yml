@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: trustsoft-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: trustsoft
+      POSTGRES_PASSWORD: trustsoft_dev_password
+      POSTGRES_DB: trustsoft
+    ports:
+      - "15432:5432"
+    volumes:
+      - trustsoft_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  trustsoft_postgres_data:
